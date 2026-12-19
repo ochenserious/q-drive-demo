@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ICONS 37" clip-path="url(#clip0_0_4847)">
+<rect id="Rectangle icon" width="36" height="36" rx="12" fill="black" fill-opacity="0.06"/>
+<path id="Line 5" d="M10 9L10.9388 9.95049C13.1835 12.2233 13.1658 15.884 10.8991 18.1349C8.34291 20.6734 8.7236 24.9225 11.6667 27" stroke-width="1.6" stroke-linecap="round" stroke="black"/>
+<path id="Line 6" d="M17 9L17.9611 9.97315C20.2329 12.2734 20.3293 15.942 18.1815 18.3583L18.0565 18.4989C15.8333 21.0001 16.109 24.842 18.6667 27" stroke-width="1.6" stroke-linecap="round" stroke="black"/>
+<path id="Line 7" d="M24 9L24.9611 9.97315C27.2329 12.2734 27.3293 15.942 25.1815 18.3583L25.0565 18.4989C22.8333 21.0001 23.109 24.842 25.6667 27" stroke-width="1.6" stroke-linecap="round" stroke="black"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4847">
+<rect width="36" height="36" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ICONS 36 Pix" clip-path="url(#clip0_0_3312)">
+<rect id="Rectangle icon" width="36" height="36" rx="12" fill="black" fill-opacity="0.06"/>
+<mask id="stroke0_0_3312" fill="white">
+<path d="M6 13.875C6 12.3562 7.19391 11.125 8.66667 11.125H10.6667C11.506 11.125 12.2964 10.7175 12.8 10.025L14.2 8.1C14.7036 7.40754 15.494 7 16.3333 7H19.6667C20.506 7 21.2964 7.40754 21.8 8.1L23.2 10.025C23.7036 10.7175 24.494 11.125 25.3333 11.125H27.3333C28.8061 11.125 30 12.3562 30 13.875V26.25C30 27.7688 28.8061 29 27.3333 29H8.66667C7.19391 29 6 27.7688 6 26.25V13.875Z"/>
+</mask>
+<path id="Vector" d="M6 13.875C6 12.3562 7.19391 11.125 8.66667 11.125H10.6667C11.506 11.125 12.2964 10.7175 12.8 10.025L14.2 8.1C14.7036 7.40754 15.494 7 16.3333 7H19.6667C20.506 7 21.2964 7.40754 21.8 8.1L23.2 10.025C23.7036 10.7175 24.494 11.125 25.3333 11.125H27.3333C28.8061 11.125 30 12.3562 30 13.875V26.25C30 27.7688 28.8061 29 27.3333 29H8.66667C7.19391 29 6 27.7688 6 26.25V13.875Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="black" mask="url(#stroke0_0_3312)"/>
+<mask id="stroke1_0_3312" fill="white">
+<path d="M18 24C20.7614 24 23 21.7614 23 19C23 16.2386 20.7614 14 18 14C15.2386 14 13 16.2386 13 19C13 21.7614 15.2386 24 18 24Z"/>
+</mask>
+<path id="Vector_2" d="M23 19C23 21.7614 20.7614 24 18 24C15.2386 24 13 21.7614 13 19C13 16.2386 15.2386 14 18 14C20.7614 14 23 16.2386 23 19Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="black" stroke-opacity="0.6" mask="url(#stroke1_0_3312)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_3312">
+<rect width="36" height="36" fill="white"/>
+</clipPath>
+</defs>
+</svg>

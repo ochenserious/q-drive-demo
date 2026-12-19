@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Q Drive · Аренда автомобиля</title>
+  <link rel="icon" href="assets/q.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"><div class="orbits"><i></i><i></i><i></i><i></i></div></div>
+  <header class="studio">
+    <div class="brand" aria-label="Q Drive"><img src="assets/q.svg" alt=""><img src="assets/drive.svg" alt=""></div>
+    <div class="tools">
+      <button data-act="reset" title="Начать заново">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.8 8"/></svg>
+        <span>Заново</span>
+      </button>
+      <button data-act="expand" title="На весь экран" aria-label="На весь экран">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+      </button>
+    </div>
+  </header>
+  <nav id="journey" aria-label="Перейти к этапу демонстрации"></nav>
+  <aside class="guide"><p id="hint"></p></aside>
+  <div id="device">
+    <main id="app" aria-label="Q Drive">
+      <div id="map" aria-label="Карта автомобилей">
+        <div id="world"><div id="layer"></div><div id="pins"></div></div>
+        <div id="controls"></div>
+      </div>
+      <section id="sheet" hidden></section>
+      <div id="bar"></div>
+      <div id="tabs"></div>
+      <div id="status" aria-hidden="true"><span>9:41</span><img src="assets/status.svg" alt=""></div>
+      <div class="home" aria-hidden="true"></div>
+      <div id="shade" hidden></div>
+      <div id="notice" role="status"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

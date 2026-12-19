@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group" filter="url(#filter0_i_0_1986)">
+<mask id="mask0_0_1986" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+<path id="Rectangle 1100" d="M0 12C0 8.27247 0 6.4087 0.608964 4.93853C1.42092 2.97831 2.97831 1.42092 4.93853 0.608964C6.4087 0 8.27247 0 12 0V0C15.7275 0 17.5913 0 19.0615 0.608964C21.0217 1.42092 22.5791 2.97831 23.391 4.93853C24 6.4087 24 8.27247 24 12V12C24 15.7275 24 17.5913 23.391 19.0615C22.5791 21.0217 21.0217 22.5791 19.0615 23.391C17.5913 24 15.7275 24 12 24V24C8.27247 24 6.4087 24 4.93853 23.391C2.97831 22.5791 1.42092 21.0217 0.608964 19.0615C0 17.5913 0 15.7275 0 12V12Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_1986)">
+<path id="Ellipse 388" d="M11.9998 -2.40021C9.53065 -2.40021 7.10299 -1.73886 4.94998 -0.479676C2.79698 0.779506 0.990977 2.59421 -0.294564 4.79014C-1.5801 6.98606 -2.30199 9.48943 -2.39088 12.0598C-2.47977 14.6301 -1.93268 17.1811 -0.802154 19.4677C0.32837 21.7543 2.00434 23.6997 4.06478 25.117C6.12523 26.5342 8.50091 27.3758 10.9636 27.5609C13.4264 27.746 15.8934 27.2683 18.1278 26.1737C20.3622 25.0792 22.2889 23.4046 23.7228 21.3107L11.9998 12.5998V-2.40021Z" fill="#00F2CA" fill-opacity="0.5"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_1986" x="0" y="0" width="23.7228" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_1986"/>
+</filter>
+</defs>
+</svg>
